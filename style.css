@@ -57,14 +57,30 @@ a:hover{color:#fff}
 .logo{text-decoration:none;display:block;max-width:min(100%,28rem)}
 .logo-mark{
   display:block;
-  font-family:var(--metal);
+  font-family:"Metal Mania","New Rocker","Pirata One",Impact,cursive;
   font-weight:400;
   font-size:clamp(.95rem,2.1vw,1.45rem);
   letter-spacing:.06em;
   text-transform:uppercase;
-  color:var(--gold);
+  color:#ffe08a;
   line-height:1.15;
-  text-shadow:0 0 14px #ffd45a88,0 0 8px #ff3dad66,0 2px 6px #000;
+  text-shadow:
+    0 -1px 0 #fff8d0,
+    0 1px 0 #b88914,
+    0 2px 0 #5a3e0a,
+    0 0 8px #ffd45acc,
+    0 0 16px #ff7a1a88,
+    0 2px 6px #000;
+}
+@supports ((-webkit-background-clip:text) or (background-clip:text)){
+  .logo-mark{
+    background:linear-gradient(180deg,#ffffff 0%,#fff6d0 14%,#ffd45a 38%,#fff1b0 55%,#c9a227 76%,#6a4a0c 100%);
+    -webkit-background-clip:text;
+    background-clip:text;
+    -webkit-text-fill-color:transparent;
+    text-shadow:none;
+    filter:drop-shadow(0 0 5px #ffd45acc) drop-shadow(0 0 11px #ff6a1a77) drop-shadow(0 2px 3px #000);
+  }
 }
 nav{display:flex;flex-wrap:wrap;gap:.3rem 1rem;font-size:.92rem}
 nav a{color:var(--mute);text-decoration:none}
@@ -81,14 +97,32 @@ nav a:hover{color:var(--blue)}
 .hero-copy{display:grid;grid-template-columns:minmax(0,150px) 1fr;gap:1.4rem;align-items:end;max-width:1100px;margin:0 auto}
 .portrait,.portrait-wrap img{width:100%;height:auto;border-radius:18px;border:2px solid #ffd45a99;box-shadow:0 12px 40px #0008,0 0 0 1px #4df0ff44;display:block}
 .brand-mark{
-  font-family:var(--metal);
+  font-family:"Metal Mania","New Rocker","Pirata One",Impact,cursive;
   font-weight:400;
   font-size:clamp(2.6rem,8vw,6.2rem);
   line-height:.95;
-  letter-spacing:.04em;
-  color:#fff;
+  letter-spacing:.03em;
+  color:#ffe9a8;
   margin:0 0 .35rem;
-  text-shadow:0 0 22px #ff3dad,0 0 14px #4df0ff,0 2px 4px #000,0 6px 18px #000c;
+  text-shadow:
+    0 -1px 0 #fffef8,
+    0 1px 0 #d4a82a,
+    0 2px 0 #8a6a14,
+    0 3px 1px #2a1a04,
+    0 0 8px #ffd45add,
+    0 0 18px #ff7a1aaa,
+    0 0 34px #ff2a2a66,
+    0 8px 18px #000c;
+}
+@supports ((-webkit-background-clip:text) or (background-clip:text)){
+  .brand-mark{
+    background:linear-gradient(180deg,#ffffff 0%,#fff6d0 8%,#ffd45a 26%,#b88914 46%,#fff4c4 60%,#e6bf40 78%,#8a6410 100%);
+    -webkit-background-clip:text;
+    background-clip:text;
+    -webkit-text-fill-color:transparent;
+    text-shadow:none;
+    filter:drop-shadow(0 0 4px #ffd45acc) drop-shadow(0 0 14px #ff6a1a99) drop-shadow(0 3px 8px #000e);
+  }
 }
 .tagline-rock{
   font-family:var(--metal);
