@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://bannervictorstardust.github.io/sitemap.xml
+Sitemap: https://SITE_URL_PLACEHOLDER/sitemap.xml
