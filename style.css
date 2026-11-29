@@ -220,6 +220,11 @@ h3 span{color:var(--mute);font-weight:400;font-size:.9rem;margin-left:.4rem}
 .site-footer p{position:relative;z-index:1;text-shadow:0 1px 10px #000a}
 .site-footer .footer-name{font:700 1.35rem/1.2 Georgia,serif;color:var(--gold);margin:0 0 .5rem;letter-spacing:.02em}
 footer a{color:var(--blue)}
+.site-footer .visitor-count{margin:1.15rem 0 0}
+.site-footer .visitor-count img{
+  display:inline-block;height:28px;width:auto;vertical-align:middle;
+  border-radius:3px;box-shadow:0 0 14px #ffd45a55;
+}
 
 @media(max-width:860px){
   .logo-mark{font-size:clamp(.82rem,4.2vw,1.15rem)}
