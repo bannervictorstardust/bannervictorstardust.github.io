@@ -283,6 +283,7 @@ footer a{color:var(--blue)}
   .shop-nav{width:100%}
 }
 
+
 .promo-gaston{margin:0 0 1.6rem}
 .promo-gaston-inner{
   display:grid;
@@ -308,4 +309,59 @@ footer a{color:var(--blue)}
 @media(max-width:860px){
   .promo-gaston-inner{grid-template-columns:1fr}
   .promo-gaston img{min-height:0;max-height:320px}
+}
+
+.booktok-videos{margin:1.15rem 0 0}
+#diogenes .booktok-videos{margin-top:1.4rem}
+.booktok-heading{
+  margin:0 0 .7rem;
+  color:var(--gold);
+  font:700 .82rem/1.2 var(--font);
+  letter-spacing:.16em;
+  text-transform:uppercase;
+}
+.booktok-grid{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  align-items:flex-start;
+  gap:1rem;
+}
+.booktok-player{
+  margin:0;
+  background:#0c0a16;
+  border:1px solid #ffd45a44;
+  border-radius:var(--r);
+  overflow:hidden;
+  box-shadow:0 8px 24px #0006;
+}
+.booktok-player.booktok-cuadrada{flex:1 1 16rem;max-width:22rem}
+.booktok-player.booktok-horizontal{flex:1 1 22rem;max-width:34rem}
+.booktok-player.booktok-subtitulos{flex:0 1 13rem;max-width:16rem}
+.booktok-player video{
+  display:block;
+  width:100%;
+  height:auto;
+  max-height:32rem;
+  background:#000;
+  vertical-align:middle;
+}
+.booktok-player.booktok-cuadrada video{aspect-ratio:1/1;object-fit:contain}
+.booktok-player.booktok-horizontal video{aspect-ratio:16/9;object-fit:contain}
+.booktok-player.booktok-subtitulos video{aspect-ratio:9/16;object-fit:contain;max-height:28rem;margin:0 auto}
+.booktok-player figcaption{
+  margin:0;
+  padding:.55rem .7rem .7rem;
+  color:var(--gold);
+  font-weight:700;
+  letter-spacing:.08em;
+  text-transform:uppercase;
+  font-size:.78rem;
+  text-align:center;
+}
+@media(max-width:860px){
+  .booktok-player.booktok-cuadrada,
+  .booktok-player.booktok-horizontal,
+  .booktok-player.booktok-subtitulos{flex:1 1 100%;max-width:none}
+  .booktok-player.booktok-subtitulos video{max-height:none;max-width:22rem}
 }
